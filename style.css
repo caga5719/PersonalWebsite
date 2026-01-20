@@ -1,15 +1,26 @@
 #container {
-    height: 100vh;
-    background-color: #009dc4;
+    margin: 0;
     display: flex;
-    flex-flow: column;
-    justify-content: space-evenly;
+    flex-flow: column nowrap;
     align-items: stretch;
 }
 
 .section {
-    border: 5px solid orange;
+    min-height: 100px;
     width: inherit;
+    text-overflow: auto;
+}
+
+#mountainHeader {
+    height: 35%;
+    background-image: url(pictures/RockyMountainsPic2.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    text-align: center;
+    font-size: 25px;
+    text-shadow: 2px 2px 5px black;
+    color: aquamarine;
+    
 }
 
 #about {
