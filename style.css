@@ -3,6 +3,7 @@
     display: flex;
     flex-flow: column nowrap;
     align-items: stretch;
+    height: 100vh;
 }
 
 .section {
@@ -11,8 +12,13 @@
     text-overflow: auto;
 }
 
+div {
+    flex-grow: 1;
+    text-align: center;
+}
+
 #mountainHeader {
-    height: 35%;
+    min-height: 35%;
     background-image: url(pictures/RockyMountainsPic2.jpg);
     background-size: cover;
     background-repeat: no-repeat;
